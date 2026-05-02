@@ -1,0 +1,7 @@
+Library/
+Temp/
+Build/
+Builds/
+.vs/
+*.csproj
+*.sln
